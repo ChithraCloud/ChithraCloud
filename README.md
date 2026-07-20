@@ -2,7 +2,7 @@
 
 ## Senior Cloud Data Engineer | Technical Project Manager | Business Continuity Leader
 
-I am a technology professional with **17+ years of experience** delivering enterprise-scale data engineering, cloud modernization, project delivery, and operational resilience solutions for global organizations.
+Building scalable Azure data platforms, modernizing enterprise applications, and leading technical delivery with 17+ years of enterprise IT experience.
 
 My career spans software development, ETL engineering, Azure cloud migration, technical leadership, crisis management, and business continuity across Banking, Financial Services, and IT Consulting.
 
@@ -104,6 +104,14 @@ Upcoming Projects:
 - End-to-End ETL Pipeline
 
 ---
+## 🏆 Certifications
+
+- Microsoft Certified (SQL Server)
+- ISO 27001 Lead Auditor
+- CBCI - Business Continuity Institute
+- Azure Fundamentals (In Progress)
+- Azure Administrator (Planned)
+- ---
 
 ## 🎯 Career Goal
 
